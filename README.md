@@ -11,6 +11,16 @@
 
 ---
 
+<!-- ======================== -->
+<!--         TYPING SVG       -->
+<!-- ======================== -->
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Creative+Developer;UI+Animation+Lover;Futuristic+Designs&font=Fira+Code&size=24&duration=3000&pause=1000&color=00ffff&center=true&width=600&height=50" alt="Typing SVG">
+</p>
+
+---
+
 ## 👋 Hello, I'm Ibrahim
 
 **Full-Stack Web Developer**  
@@ -32,25 +42,24 @@ I develop **end-to-end web applications** — from responsive front-end interfac
 
 ---
 
-## ✦ Tech Stack
+## ✦ Tech Stack & Badges
 
-### 🖥️ Front-End
-- HTML5 · CSS3 · JavaScript · TypeScript  
-- React.js · Vue.js  
-- Tailwind CSS · Bootstrap  
+<p align="center">
+  <!-- Front-End / Languages -->
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind">
+  <img src="https://img.shields.io/badge/Vue.js-42b883?style=for-the-badge&logo=vue.js&logoColor=white" alt="Vue.js">
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
 
-### 🧠 Back-End
-- Python · Django · Flask  
-- REST API design  
-- OAuth / JWT authentication  
-- CSRF protection · HTTPS / SSL  
-
-### 🗄️ Databases
-- MySQL · SQLite3  
-
-### 🛠️ Tools & Workflow
-- Git & GitHub  
-- VS Code · PyCharm  
+  <!-- Back-End / Tools -->
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django">
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+</p>
 
 ---
 
