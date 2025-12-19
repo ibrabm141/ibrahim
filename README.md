@@ -1,3 +1,16 @@
+<!-- ======================== -->
+<!--       GITHUB STATS       -->
+<!-- ======================== -->
+
+### 🔥 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ibrabm141&show_icons=true&theme=radical" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ibrabm141&layout=compact&theme=radical" alt="Top Languages" />
+</p>
+
+---
+
 ## 👋 Hello, I'm Ibrahim
 
 **Full-Stack Web Developer**  
